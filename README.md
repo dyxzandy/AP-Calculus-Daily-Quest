@@ -6,7 +6,8 @@ Original AB and BC practice from the AP Calculus Discord community. Open a quest
 
 | Date | Course | Topic | Practice | Worked solution |
 |:--|:--|:--|:--|:--|
-| Dec 21 | AB | Accumulation, extrema and the Intermediate Value Theorem | [Free response](2026/12/26_12_21_question.png) | Pending |
+| Dec 22 | BC | Taylor series and interval of convergence | [Multiple choice](2026/12/26_12_22_question.png) | Pending |
+| Dec 21 | AB | Accumulation, extrema and the Intermediate Value Theorem | [Free response](2026/12/26_12_21_question.png) | [Solution](2026/12/26_12_21_solution.png) |
 | Dec 20 | BC | Parametric motion, speed and vertical tangents | [Free response](2026/12/26_12_20_question.png) | [Solution](2026/12/26_12_20_solution.png) |
 | Dec 19 | AB/BC | Signed area, the product rule and the Fundamental Theorem of Calculus | [Multiple choice](2026/12/26_12_19_question.png) | [Solution](2026/12/26_12_19_solution.png) |
 
