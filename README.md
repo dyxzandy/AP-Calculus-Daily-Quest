@@ -6,7 +6,8 @@ Original AB and BC practice from the AP Calculus Discord community. Open a quest
 
 | Date | Course | Topic | Practice | Worked solution |
 |:--|:--|:--|:--|:--|
-| Dec 23 | AB | Related rates in a conical tank | [Free response](2026/12/26_12_23_question.png) | Pending |
+| Dec 24 | BC | Integration by parts with tabulated values | [Free response](2026/12/26_12_24_question.png) | Pending |
+| Dec 23 | AB | Related rates in a conical tank | [Free response](2026/12/26_12_23_question.png) | [Solution](2026/12/26_12_23_solution.png) |
 | Dec 22 | BC | Taylor series and interval of convergence | [Multiple choice](2026/12/26_12_22_question.png) | [Solution](2026/12/26_12_22_solution.png) |
 | Dec 21 | AB | Accumulation, extrema and the Intermediate Value Theorem | [Free response](2026/12/26_12_21_question.png) | [Solution](2026/12/26_12_21_solution.png) |
 | Dec 20 | BC | Parametric motion, speed and vertical tangents | [Free response](2026/12/26_12_20_question.png) | [Solution](2026/12/26_12_20_solution.png) |
